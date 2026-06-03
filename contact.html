@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>যোগাযোগ | Al Aksa — ভিসা ও টিকেট পরামর্শ</title>
+  <meta name="description" content="Al Aksa-এর সাথে যোগাযোগ করুন — ফোন, WhatsApp বা মেসেজ। ভিসা ও টিকেট সম্পর্কিত যেকোনো প্রয়োজনে আমরা পাশে আছি।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark"><i class="fa-solid fa-paper-plane"></i></span>
+        <span class="logo-text">Al <span>Aksa</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">হোম</a></li>
+        <li><a href="services.html">সার্ভিস</a></li>
+        <li><a href="countries.html">দেশসমূহ</a></li>
+        <li><a href="promise.html">প্রতিশ্রুতি</a></li>
+        <li><a href="contact.html" class="active">যোগাযোগ</a></li>
+      </ul>
+      <a href="tel:+8801538372804" class="btn btn-primary nav-cta">
+        <i class="fa-solid fa-phone"></i> কল করুন
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <header class="page-hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container page-hero-inner">
+      <div class="breadcrumb">
+        <a href="index.html">হোম</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span class="current">যোগাযোগ</span>
+      </div>
+      <h1>আমাদের সাথে <span class="gradient-text">যোগাযোগ</span> করুন</h1>
+      <p>ভিসা বা টিকেট সম্পর্কিত যেকোনো প্রশ্নে আমরা সাড়া দিতে প্রস্তুত। নিচের যেকোনো মাধ্যমে যোগাযোগ করুন।</p>
+    </div>
+  </header>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" style="padding-top:70px;">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- info -->
+        <div class="contact-info reveal">
+          <a href="tel:+8801538372804" class="ci-card">
+            <div class="ci-ic"><i class="fa-solid fa-phone"></i></div>
+            <div><h4>ফোন করুন</h4><p>+880 1538-372804</p></div>
+          </a>
+          <a href="https://wa.me/8801538372804" target="_blank" rel="noopener" class="ci-card wa">
+            <div class="ci-ic"><i class="fa-brands fa-whatsapp"></i></div>
+            <div><h4>WhatsApp</h4><p>+880 1538-372804</p></div>
+          </a>
+          <a href="mailto:info@alaksa.com" class="ci-card">
+            <div class="ci-ic"><i class="fa-solid fa-envelope"></i></div>
+            <div><h4>ইমেইল</h4><p>info@alaksa.com</p></div>
+          </a>
+          <div class="ci-card">
+            <div class="ci-ic"><i class="fa-solid fa-clock"></i></div>
+            <div><h4>অফিস সময়</h4><p>শনি – বৃহস্পতি, সকাল ১০টা – রাত ৮টা</p></div>
+          </div>
+        </div>
+
+        <!-- form -->
+        <div class="contact-form reveal">
+          <h3>মেসেজ পাঠান</h3>
+          <p>ফর্মটি পূরণ করুন — আমরা দ্রুত আপনার সাথে যোগাযোগ করব।</p>
+          <form id="contactForm" action="https://wa.me/8801538372804" method="get" onsubmit="return sendWhatsApp(event)">
+            <div class="form-row">
+              <div class="field">
+                <label for="name">আপনার নাম</label>
+                <input type="text" id="name" name="name" placeholder="পুরো নাম" required />
+              </div>
+              <div class="field">
+                <label for="phone">ফোন নম্বর</label>
+                <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="service">কোন সার্ভিস প্রয়োজন?</label>
+              <select id="service" name="service" required>
+                <option value="">— নির্বাচন করুন —</option>
+                <option value="ভিসা প্রসেসিং">ভিসা প্রসেসিং</option>
+                <option value="টিকেট প্রসেসিং">বিমান টিকেট</option>
+                <option value="কনসালটেন্সি">ট্র্যাভেল কনসালটেন্সি</option>
+                <option value="হোটেল/প্যাকেজ">হোটেল ও প্যাকেজ বুকিং</option>
+                <option value="অন্যান্য">অন্যান্য</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">আপনার বার্তা</label>
+              <textarea id="message" name="message" placeholder="আপনার প্রয়োজন বিস্তারিত লিখুন..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%; justify-content:center;">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp-এ পাঠান
+            </button>
+            <p class="form-note">সাবমিট করলে আপনার তথ্যসহ WhatsApp চ্যাট খুলবে।</p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="f-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark"><i class="fa-solid fa-paper-plane"></i></span>
+          <span class="logo-text">Al <span>Aksa</span></span>
+        </a>
+        <p>আপনার বিশ্বস্ত ট্র্যাভেল ও ভিসা সার্ভিস পার্টনার।</p>
+      </div>
+      <div class="f-col">
+        <h5>সার্ভিস</h5>
+        <a href="services.html">ভিসা প্রসেসিং</a>
+        <a href="services.html">টিকেট প্রসেসিং</a>
+        <a href="services.html">কনসালটেন্সি</a>
+      </div>
+      <div class="f-col">
+        <h5>যোগাযোগ</h5>
+        <a href="tel:+8801538372804"><i class="fa-solid fa-phone"></i> +880 1538-372804</a>
+        <a href="https://wa.me/8801538372804"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© ২০২৬ Al Aksa। সর্বস্বত্ব সংরক্ষিত।</div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/8801538372804" class="fab-whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+  <script>
+    // Build a prefilled WhatsApp message from the form fields
+    function sendWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+      const text =
+        `আসসালামু আলাইকুম, আমি Al Aksa-এর সেবা নিতে চাই।%0A%0A` +
+        `নাম: ${name}%0A` +
+        `ফোন: ${phone}%0A` +
+        `সার্ভিস: ${service}%0A` +
+        `বার্তা: ${message}`;
+      window.open(`https://wa.me/8801538372804?text=${text}`, '_blank');
+      return false;
+    }
+  </script>
+</body>
+</html>
